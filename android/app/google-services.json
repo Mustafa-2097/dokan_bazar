@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "289333664073",
+    "project_id": "dokan-bazar-516f5",
+    "storage_bucket": "dokan-bazar-516f5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:289333664073:android:10a6169dd9707c96a26298",
+        "android_client_info": {
+          "package_name": "com.example.dokan_bazar"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "289333664073-3bv8hf200r68p68cuv1rqf2hel2l45f9.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.dokan_bazar",
+            "certificate_hash": "7626e284155ed7d1822bbd662cd8d47aca6fc074"
+          }
+        },
+        {
+          "client_id": "289333664073-etd9mequ6l64gr3t5sa4mbfuka13p904.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD2MfER0aCiVmoi_xtQWPixzk8NpT7VQzU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "289333664073-etd9mequ6l64gr3t5sa4mbfuka13p904.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "289333664073-hqgqt2i329ila8imj08milcgc28bjfjr.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.dokanBazar"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

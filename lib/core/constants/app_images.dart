@@ -1,41 +1,43 @@
 class ImagePath {
+  ImagePath._();
+
   static const icon = 'images/icons/icon.png';
+  static const colorIcon= 'images/icons/color_icon.png';
   static const imgBg = 'images/img_bg.png';
   static const imgSignin = 'images/img_sign_in.png';
   static const bdFlag = 'images/bd_flag.png';
   static const google = 'images/icons/google.png';
   static const fb = 'images/icons/fb.png';
 
+  static const location = 'images/icons/location.png';
 
-  // static const search = 'assets/icons/search.png';
-  // static const cart = 'assets/icons/cart.png';
-  // static const heart = 'assets/icons/heart.png';
+  static const bg_01= 'images/flipper/bg_01.png';
+  static const img_01= 'images/flipper/img_01.png';
+
+  static const banana = 'images/items/banana.png';
+  static const apple = 'images/items/apple.png';
+  static const pepper = 'images/items/pepper.png';
+  static const ginger = 'images/items/ginger.png';
+  static const beef = 'images/items/beef.png';
+  static const chicken = 'images/items/chicken.png';
+  static const pulses = 'images/items/pulses.png';
+  static const rice = 'images/items/rice.png';
+
+  static const fruitsVeg = 'images/products/fruits_veg.png';
+  static const oilGhee = 'images/products/oil_ghee.png';
+  static const meatFish = 'images/products/meat_fish.png';
+  static const bakerySnacks = 'images/products/bakery_snacks.png';
+  static const dairyEggs = 'images/products/dairy_eggs.png';
+  static const beverages = 'images/products/beverages.png';
+
   //
-  // static const user01 = 'assets/users/user01.png';
-  // static const user02 = 'assets/users/user02.png';
-  // static const user03 = 'assets/users/user03.png';
-  // static const user04 = 'assets/users/user04.png';
-  // static const user05= 'assets/users/user05.png';
-  //
-  // static const helmet01 = 'assets/helmets/helmet01.png';
-  // static const helmet02 = 'assets/helmets/helmet02.png';
-  // static const star = 'assets/icons/star.png';
-  //
-  // static const event01 = 'assets/events/event01.png';
-  // static const event02 = 'assets/events/event02.png';
-  // static const event03 = 'assets/events/event03.png';
-  // static const person01 = 'assets/events/person01.png';
-  // static const person02 = 'assets/events/person02.png';
-  // static const person03 = 'assets/events/person03.png';
-  //
-  // static const services01 = 'assets/services/services01.png';
-  // static const services02 = 'assets/services/services02.png';
-  // static const services03 = 'assets/services/services03.png';
-  // static const services04 = 'assets/services/services04.png';
-  //
-  //
-  // static const care01 = 'assets/cares/care01.png';
-  // static const care02 = 'assets/cares/care02.png';
-  // static const care03 = 'assets/cares/care03.png';
+  static const sprite = 'images/beverages/sprite.png';
+  static const coke = 'images/beverages/coke.png';
+  static const appleJuice = 'images/beverages/apple_juice.png';
+  static const orangeJuice = 'images/beverages/orange_juice.png';
+  static const cocaCola = 'images/beverages/coca_cola.png';
+  static const pepsi = 'images/beverages/pepsi.png';
+
+  static const orderAccept = 'images/order_accept.png';
 
 }

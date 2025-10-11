@@ -1,39 +1,23 @@
-import 'package:dokan_bazar/screens/onboarding_screen.dart';
-import 'package:dokan_bazar/screens/signin_screen.dart';
-import 'package:dokan_bazar/screens/splash_screen.dart';
+import 'package:dokan_bazar/firebase_options.dart';
+import 'package:dokan_bazar/my_app.dart';
+import 'package:firebase_core/firebase_core.dart';
 import 'package:flutter/material.dart';
 import 'package:device_preview/device_preview.dart';
+import 'package:get/get.dart';
+import 'core/widgets/cart/controllers/cart_controller.dart';
+import 'core/widgets/favourite/controllers/favourite_controller.dart';
 
-import 'core/constants/app_colors.dart';
-
-void main() {
-  runApp(
-      DevicePreview(
-        enabled: true,
-        builder: (context) => MyApp(),
-      )
+void main() async {
+  WidgetsFlutterBinding.ensureInitialized();
+  await Firebase.initializeApp(
+    options: DefaultFirebaseOptions.currentPlatform,
   );
-}
-
-class MyApp extends StatelessWidget {
-  const MyApp({super.key});
-
-  @override
-  Widget build(BuildContext context) {
-    return MaterialApp(
-      builder: DevicePreview.appBuilder,
-      debugShowCheckedModeBanner: false,
-      theme: ThemeData(
-        primarySwatch: Colors.green,
-        primaryColor: AppColors.primaryGreen,
-      ),
-      //home: SplashScreen(),
-      //home: OnboardingScreen(),
-      home: SigninScreen(),
-      routes: {
-        '/home': (context) => OnboardingScreen(),
-        '/sign_in': (context) => SigninScreen(),
-      },
-    );
-  }
+  Get.lazyPut(() => CartController());
+  Get.lazyPut(() => FavouriteController());
+  runApp(
+    DevicePreview(
+      enabled: true,
+      builder: (context) => const MyApp(),
+    ),
+  );
 }
